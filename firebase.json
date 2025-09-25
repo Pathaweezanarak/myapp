@@ -1,0 +1,38 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "myapp-nickzanarak",
+          "appId": "1:415038149264:android:91561cb3cb09f4ff6fbe15",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "myapp-nickzanarak",
+          "configurations": {
+            "android": "1:415038149264:android:91561cb3cb09f4ff6fbe15",
+            "ios": "1:415038149264:ios:1318a2ee8367972d6fbe15",
+            "web": "1:415038149264:web:1a210b3834a6fd486fbe15",
+            "windows": "1:415038149264:web:46dea95f61b306c46fbe15"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
